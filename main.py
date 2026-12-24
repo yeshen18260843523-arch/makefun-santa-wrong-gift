@@ -1,6 +1,5 @@
 """Santa files an official explanation for the gift mix-up."""
 
-
 sleigh_log = {
     "culprit": "the reindeer union",
     "policy": "every gift get a surprise plot twist this year",
